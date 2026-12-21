@@ -8,8 +8,18 @@ const initialState = {
 const authSlice = createSlice({
     name: "auth",
     initialState,
-    reducer: { }
+    reducer: { 
+        login: (state, action) => {
+           state.status = true;
+           state.userData = action.payload.userData;
+        },
+        logout: (state) => {
+            state.statusmn= false;
+            state.userData = null;
+        }
+    }
 })
 
+export const {} = authSlice.action;
 
 export default authSlice.reducer;
